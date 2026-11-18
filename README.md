@@ -1,6 +1,6 @@
 # DOC_PUBLIC_AIL12_PDF
 
-Date: 07/12/2026
+Date: 12/07/2026
 
 **Aurora Imaging Library Version** 12.00
 
